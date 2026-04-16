@@ -1,0 +1,12 @@
+[
+    {
+        "amount": 45,
+        "category": "cake",
+        "description": "caking"
+    },
+    {
+        "amount": 60,
+        "category": "balloons",
+        "description": "ballooning"
+    }
+]

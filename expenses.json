@@ -1,0 +1,22 @@
+[
+    {
+        "amount": 50,
+        "category": "food",
+        "description": "lunch with friends"
+    },
+    {
+        "amount": 30,
+        "category": "transport",
+        "description": "uber to campus"
+    },
+    {
+        "amount": 100,
+        "category": "food",
+        "description": "weekly groceries"
+    },
+    {
+        "amount": 15,
+        "category": "fun",
+        "description": "netflix"
+    }
+]
